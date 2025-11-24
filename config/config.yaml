@@ -1,0 +1,10 @@
+http_api:
+  http_addr: ":8080"
+
+postgres:
+  host: "postgres"
+  port: "5432"
+  user: "postgres"
+  password: "mysecretpassword"
+  database: "postgres"
+  ssl_mode: "disable"
